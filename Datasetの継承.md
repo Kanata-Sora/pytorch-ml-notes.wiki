@@ -1,3 +1,4 @@
+【Dataset継承の意義】
 PyTorch の Dataset とは、PyTorch が標準で提供している「データセットのための共通ルールを定めた親クラス」である。
 from torch.utils.data import Dataset で読み込んでいるのがこの親クラスであり、データを扱うための基本的な仕組みを定義したものになっている。
 
